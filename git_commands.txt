@@ -6,3 +6,6 @@ git commit -m "message"
 new branch created
 
 this is from remote repo
+
+
+git fetch command
