@@ -12,3 +12,9 @@ git fetch command
 
 
 git stash from UI
+
+
+git stash from UI
+
+
+git stash
