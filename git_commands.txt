@@ -9,3 +9,6 @@ this is from remote repo
 
 
 git fetch command
+
+
+git stash from UI
